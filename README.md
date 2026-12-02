@@ -28,6 +28,11 @@ Verificación y validación de la capa de servicios (Backend):
 * **Colecciones CRUD:** Diseño de pruebas manuales y flujos funcionales de peticiones (POST, GET, PUT, DELETE).
 * **Análisis Técnico:** Validación de códigos de estado HTTP, control de errores y documentación técnica de endpoints.
 
+### 🐍 [05. Sistema de Gestión de Inventario - Python & SQLite](./Entrega_Final.py)
+Aplicación de consola en Python con persistencia en base de datos local SQLite (`inventario.db`) para gestión integral de inventario:
+* **Operaciones CRUD y Búsqueda:** Registro, consulta general, búsqueda por ID, actualización conservando valores actuales y eliminación de productos.
+* **Validación de Datos y Control de Errores:** Uso de consultas parametrizadas (`?`) contra inyección SQL, validación de tipos numéricos/valores no negativos y `rollback` ante fallos de base de datos, además de reporte de bajo stock.
+
 ---
 
 ## 🛠️ Stack Técnico & Metodologías
